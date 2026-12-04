@@ -236,13 +236,6 @@ pipeline {
                 }
             }
         }
-        stage('Approval') {
-            steps {
-                script {
-                    input message: '¿Aprobar despliegue a Producción?', ok: 'Sí, continuar'
-                }
-            }
-        }
         stage('Deploy') {
             steps {
                 echo "Desplegando aplicación en ambiente productivo..."
